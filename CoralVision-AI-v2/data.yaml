@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Bleached', 'Coral Bleaching', 'Healthy', 'Healthy Coral']
+
+roboflow:
+  workspace: automatic-attendance-checker
+  project: classification-of-corals-klsde-b91gn
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/automatic-attendance-checker/classification-of-corals-klsde-b91gn/dataset/2

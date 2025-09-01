@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Coral Bleaching', 'Healthy Coral']
+
+roboflow:
+  workspace: natchanan
+  project: classification-of-corals-klsde
+  version: 29
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/natchanan/classification-of-corals-klsde/dataset/29

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Ultralytics / YOLO
+runs/
+*.pt
+
+# Datasets (large)
+**/train/images/
+**/valid/images/
+**/test/images/
+**/train/labels.cache
+**/valid/labels.cache
+**/test/labels.cache
+
+# Cache & logs
+*.log
+*.cache/
+.cache/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# OneDrive temp files
+~$*
